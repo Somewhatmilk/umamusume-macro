@@ -1,0 +1,19 @@
+﻿# secrets / local state
+config.txt
+logs/
+url_to_open.txt
+command.txt
+
+# user-supplied local template captures (never commit game assets)
+images/*.png
+images/**/*.png
+images/*.jpg
+images/**/*.jpg
+images/*.jpeg
+images/**/*.jpeg
+
+# OS & Python artifacts
+desktop.ini
+__pycache__/
+*.pyc
+.venv/

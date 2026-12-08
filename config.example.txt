@@ -1,0 +1,14 @@
+﻿
+Webhook=https://discord.com/api/webhooks/<id>/<token>
+DiscordID=<your discord user id>
+
+BaseResolution=1920x1080
+GameWindowTitle=Umamusume
+Birthdate = 199001
+PlayerName = <name>
+
+TotalScoreThreshold = 100
+NotificationThreshold = 3.9
+
+StartKey=F1
+PauseKey=F2
